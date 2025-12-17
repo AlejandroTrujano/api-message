@@ -7,5 +7,7 @@ services:
     envVars:
       - key: ASPNETCORE_ENVIRONMENT
         value: Production
-      - key: ExternalService__ApiKey # Aquí defines la estructura, pero el valor real se pone en el dashboard
-        sync: false # Esto indica que el valor es sensible y no se define en el YAML
+      - key: Send_Message__token
+        sync: false # El valor lo pones en el dashboard de Render
+      - key: Send_Message__url
+        sync: false # El valor lo pones en el dashboard de Render
