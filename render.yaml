@@ -1,13 +1,14 @@
 services:
   - type: web
     name: mi-api-dotnet
-    env: docker # Recomendado para .NET en Render
-    plan: free # Puedes cambiarlo a 'starter' si necesitas más potencia
-    region: oregon # O la región que prefieras
+    env: dotnet
+    plan: free
+    buildCommand: dotnet publish -c Release -o out
+    startCommand: dotnet out/TuProyecto.dll # Reemplaza con el nombre real de tu .dll
     envVars:
       - key: ASPNETCORE_ENVIRONMENT
         value: Production
       - key: Send_Message__token
-        sync: false # El valor lo pones en el dashboard de Render
+        sync: false
       - key: Send_Message__url
-        sync: false # El valor lo pones en el dashboard de Render
+        sync: false
