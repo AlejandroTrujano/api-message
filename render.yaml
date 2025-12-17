@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: mi-api-dotnet
+    name: api-message
     env: dotnet
     plan: free
     buildCommand: dotnet publish -c Release -o out
