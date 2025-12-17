@@ -1,0 +1,28 @@
+## --- NET Core / Visual Studio ---
+[Bb]in/
+[Oo]bj/
+out/
+.vscode/
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- Configuración y Secretos (CRÍTICO) ---
+# Ignora el archivo de configuración local que suele tener llaves de prueba
+appsettings.Development.json
+
+# Ignora archivos .env (si usas librerías como DotNetEnv)
+*.env
+.env.*
+
+## --- Publicación y Paquetes ---
+publish/
+.submodules/
+/packages/
+*.nupkg
+
+## --- Sistema y Logs ---
+*.log
+.DS_Store
+Thumbs.db

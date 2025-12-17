@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: mi-api-dotnet
+    env: docker # Recomendado para .NET en Render
+    plan: free # Puedes cambiarlo a 'starter' si necesitas más potencia
+    region: oregon # O la región que prefieras
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ExternalService__ApiKey # Aquí defines la estructura, pero el valor real se pone en el dashboard
+        sync: false # Esto indica que el valor es sensible y no se define en el YAML
