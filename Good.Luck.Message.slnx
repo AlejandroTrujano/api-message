@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Good.Luck.Message.Api/Good.Luck.Message.Api.csproj" />
+  <Project Path="Good.Luck.Message.Domain/Good.Luck.Message.Domain.csproj" />
+</Solution>
